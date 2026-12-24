@@ -14,4 +14,6 @@ Both previews show Aimbot, Visuals, Misc, Colors, and Config in the sidebar. The
 
 The individual reports describe the controls visible in each screenshot and identify the corresponding files in the supplied archive.
 
-Credits : Connexion & NULL Crew
+## Contributors & Credits.
+
+- @JozefForEver (Conexion) - NULL TEAM
